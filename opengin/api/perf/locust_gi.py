@@ -35,14 +35,9 @@ from locust import HttpUser, task, between
 
 random.seed(42)
 
-# ---------------------------------------------------------------------------
-# Real IDs fetched live from the v1.0 API (verified 2026-10-05)
-# ---------------------------------------------------------------------------
 PRESIDENTS = [
     {
-        "id": "2149-34_cit_1",   # Gotabaya Rajapaksa — 2019-11-17 to 2022-07-19
-        # Common portfolios across 2019-11-27, 2019-12-10, 2019-12-18
-        # (2151-38_cab_22 dropped — absent on Dec 10 and Dec 18)
+        "id": "2149-34_cit_1",   # Gotabaya Rajapaksa
         "portfolio_ids": [
             "2151-38_cab_1",  "2151-38_cab_4",  "2151-38_cab_8",
             "2151-38_cab_14", "2151-38_cab_16", "2151-38_cab_23",
@@ -50,8 +45,7 @@ PRESIDENTS = [
         "cabinet_dates": ["2019-12-10", "2019-12-30", "2020-02-07"],
     },
     {
-        "id": "2279-23_cit_1",   # Ranil Wickremesinghe — 2022-07-20 to 2023-09-13
-        # Common portfolios across 2024-08-02, 2024-08-07, 2024-08-14
+        "id": "2279-23_cit_1",   # Ranil Wickremesinghe
         "portfolio_ids": [
             "2289-43_cab_2",  "2289-43_cab_8",  "2289-43_cab_9",
             "2289-43_cab_12", "2289-43_cab_22", "2289-43_cab_28",
@@ -59,8 +53,7 @@ PRESIDENTS = [
         "cabinet_dates": ["2024-08-02", "2024-08-07", "2024-08-14"],
     },
     {
-        "id": "2403-03-01_cit_1",   # Anura Kumara Dissanayake — 2024-09-23 onwards
-        # Portfolios from verified snapshot (2025-10-18); 2024-10-15 and 2025-04-01 unverified
+        "id": "2403-03-01_cit_1",   # Anura Kumara Dissanayake
         "portfolio_ids": [
             "2411-10_cab_1",  "2411-10_cab_4",  "2411-10_cab_9",
             "2411-10_cab_12", "2411-10_cab_17", "2411-10_cab_18",
